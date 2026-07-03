@@ -1,0 +1,41 @@
+{"type": "pipeline_start", "topic": "国际金价", "time_range": "2026-03-01到2026-03-05", "has_chart_image": false, "has_avatar_image": false, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043680.588019}
+{"type": "artifact", "format": "json", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step1_fetch_data.json", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043898.1688786}
+{"type": "step_start", "step": "generate_chart", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043898.1749523}
+{"type": "chart_generated", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step2_chart.png", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043899.2651312}
+{"type": "step_end", "step": "generate_chart", "elapsed_ms": 1090, "status": "ok", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043899.2665036}
+{"type": "step_start", "step": "generate_scenes", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043899.2691143}
+{"type": "artifact", "format": "text", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step3_scenes_raw.txt", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043910.7938235}
+{"type": "scenes_generated", "raw_length": 435, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043910.7947876}
+{"type": "artifact", "format": "json", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step3_scenes.json", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043910.797441}
+{"type": "step_end", "step": "generate_scenes", "elapsed_ms": 11529, "status": "ok", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043910.799952}
+{"type": "step_start", "step": "generate_i2v", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043910.8027472}
+{"type": "artifact", "format": "json", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step4_i2v_payload.json", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043910.811784}
+{"type": "i2v_submit", "scene": 1, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043910.8126788}
+{"type": "i2v_task_id", "task_id": "7e76647c-46c7-471e-a958-0646a73bed2e", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043911.3019981}
+{"type": "i2v_succeeded", "video_url": "https://dashscope-7c2c.oss-accelerate.aliyuncs.com/1d/73/20260309/f1e998db/7e76647c-46c7-471e-a958-0646a73bed2e.mp4?Expires=1773130336&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=fOaTPdm1BV2gnOMiriUuc719OCc%3D", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043990.133093}
+{"type": "artifact", "format": "bytes", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step4_i2v_segment_1.mp4", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.5779688}
+{"type": "step_end", "step": "generate_i2v", "elapsed_ms": 80791, "status": "ok", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.5952127}
+{"type": "step_start", "step": "build_reference_urls", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.607747}
+{"type": "artifact", "format": "json", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step5_reference_urls.json", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.6115637}
+{"type": "reference_urls_built", "count": 2, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.6124766}
+{"type": "step_end", "step": "build_reference_urls", "elapsed_ms": 5, "status": "ok", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.6142015}
+{"type": "step_start", "step": "generate_r2v", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.6248403}
+{"type": "artifact", "format": "json", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step6_r2v_payload_0.json", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.6298232}
+{"type": "r2v_submit", "scene": 2, "index": 0, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.630712}
+{"type": "artifact", "format": "json", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step6_r2v_payload_1.json", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.6471775}
+{"type": "r2v_submit", "scene": 3, "index": 1, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.6483095}
+{"type": "artifact", "format": "json", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step6_r2v_payload_2.json", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.6520941}
+{"type": "r2v_submit", "scene": 4, "index": 2, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.653024}
+{"type": "r2v_task_id", "task_id": "a0f740e1-17e3-4001-9004-b5295dc1dcfc", "scene": 3, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.9221542}
+{"type": "r2v_task_id", "task_id": "ab56bbe9-7ff5-444f-bb98-2060de00c59a", "scene": 2, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.9298422}
+{"type": "r2v_task_id", "task_id": "889b4932-ea09-4ec3-ba22-8c453ba46f73", "scene": 4, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773043991.9407988}
+{"type": "r2v_succeeded", "video_url": "https://dashscope-7c2c.oss-accelerate.aliyuncs.com/1d/a4/20260309/51ed12f7/889b4932-ea09-4ec3-ba22-8c453ba46f73.mp4?Expires=1773130432&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=eo2dR3UHdUniURYBmiTxslvDQ%2FY%3D", "scene": 4, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044089.059906}
+{"type": "r2v_succeeded", "video_url": "https://dashscope-7c2c.oss-accelerate.aliyuncs.com/1d/2b/20260309/51ed12f7/a0f740e1-17e3-4001-9004-b5295dc1dcfc.mp4?Expires=1773130431&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=8D2P8dvfq6Sx81cUyuy2OexnbgY%3D", "scene": 3, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044089.1085186}
+{"type": "artifact", "format": "bytes", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step6_r2v_segment_3.mp4", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044089.855797}
+{"type": "artifact", "format": "bytes", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step6_r2v_segment_4.mp4", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044089.9677727}
+{"type": "r2v_succeeded", "video_url": "https://dashscope-7c2c.oss-accelerate.aliyuncs.com/1d/bc/20260309/51ed12f7/ab56bbe9-7ff5-444f-bb98-2060de00c59a.mp4?Expires=1773130437&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=nzLXIoqyqdK3j%2BGX4Z8ffSm5eYI%3D", "scene": 2, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044095.1565144}
+{"type": "artifact", "format": "bytes", "path": "D:\\download\\gen_video_poc\\gen_video\\outputs\\run_20260309_160755_11f88ae7\\artifacts\\step6_r2v_segment_2.mp4", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044095.5780654}
+{"type": "r2v_batch_complete", "count": 3, "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044095.5827944}
+{"type": "step_end", "step": "generate_r2v", "elapsed_ms": 103964, "status": "ok", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044095.5908654}
+{"type": "step_start", "step": "concatenate_video", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044095.5940375}
+{"type": "step_end", "step": "concatenate_video", "elapsed_ms": 112990, "status": "error", "error": "OSError(\"[Errno 32] Broken pipe\\n\\nMoviePy error: FFMPEG encountered the following error while writing file D:\\\\download\\\\gen_video_poc\\\\gen_video\\\\outputs\\\\run_20260309_160755_11f88ae7\\\\artifacts\\\\step7_final_video.mp4:\\n\\n b'[in#0/rawvideo @ 0000021ba6e65e00] Error during demuxing: Cannot allocate memory\\\\r\\\\n'\")", "run_id": "run_20260309_160755_11f88ae7", "ts": 1773044208.5850198}
