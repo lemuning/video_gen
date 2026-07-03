@@ -1,0 +1,53 @@
+============================================================
+各视频分段参数:
+============================================================
+
+分段 1:
+  path: D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step4_i2v_segment_1.mp4
+  resolution: 1866x1110
+  fps: 30.0
+  frame_count: 300
+  duration_seconds: 10.0
+  file_size_mb: 6.59
+  error: None
+
+分段 2:
+  path: D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step6_r2v_segment_2.mp4
+  resolution: 1280x720
+INFO:__main__:开始拼接视频
+  fps: 30.0
+  frame_count: 299
+  duration_seconds: 9.97
+  file_size_mb: 3.26
+  error: None
+WARNING:py.warnings:D:\download\gen_video_poc\gen_video\.venv\Lib\site-packages\moviepy\video\io\ffmpeg_reader.py:123: UserWarning: Warning: in file D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step4_i2v_segment_1.mp4, 6213780 bytes wanted but 0 bytes read,at frame 300/301, at time 10.00/10.03 sec. Using the last valid frame instead.
+  warnings.warn("Warning: in file %s, "%(self.filename)+
+
+WARNING:py.warnings:D:\download\gen_video_poc\gen_video\.venv\Lib\site-packages\moviepy\video\io\ffmpeg_reader.py:123: UserWarning: Warning: in file D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step6_r2v_segment_2.mp4, 2764800 bytes wanted but 0 bytes read,at frame 299/300, at time 9.97/9.98 sec. Using the last valid frame instead.
+  warnings.warn("Warning: in file %s, "%(self.filename)+
+
+INFO:__main__:视频拼接完成
+
+============================================================
+最终拼接视频参数:
+============================================================
+INFO:__main__:视频拼接完成
+  path: video_concat_test_\step7_final_video.mp4
+  resolution: 1866x1110
+  fps: 30.0
+  frame_count: 601
+  duration_seconds: 20.03
+  file_size_mb: 4.52
+  error: None
+
+============================================================
+拼接结果统计:
+============================================================
+拼接的分段数量: 2
+预期总时长: 19.97 秒
+实际总时长: 20.03 秒
+最终视频路径: video_concat_test_\step7_final_video.mp4
+
+测试文件保留路径: video_concat_test_
+
+✅ 测试完成！最终视频已生成: video_concat_test_\step7_final_video.mp4

@@ -1,0 +1,97 @@
+D:\download\gen_video_poc\gen_video\.venv\Scripts\python.exe D:\download\gen_video_poc\gen_video\concatenate_test.py
+============================================================
+各视频分段参数:
+============================================================
+
+分段 1:
+  path: D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step4_i2v_segment_1.mp4
+  resolution: 1866x1110
+  fps: 30.0
+  frame_count: 300
+  duration_seconds: 10.0
+  file_size_mb: 6.59
+  error: None
+
+分段 2:
+  path: D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step6_r2v_segment_2.mp4
+  resolution: 1280x720
+  fps: 30.0
+  frame_count: 299
+  duration_seconds: 9.97
+  file_size_mb: 3.26
+  error: None
+
+分段 3:
+  path: D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step6_r2v_segment_3.mp4
+  resolution: 1280x720
+  fps: 30.0
+  frame_count: 299
+  duration_seconds: 9.97
+  file_size_mb: 3.68
+  error: None
+
+分段 4:
+  path: D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step6_r2v_segment_4.mp4
+  resolution: 1280x720
+  fps: 30.0
+  frame_count: 270
+  duration_seconds: 9.0
+  file_size_mb: 7.83
+  error: None
+INFO:__main__:开始拼接视频（带分辨率融合）
+
+分段 5:
+  path: D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step6_r2v_segment_5.mp4
+  resolution: 1280x720
+  fps: 30.0
+  frame_count: 270
+  duration_seconds: 9.0
+  file_size_mb: 5.37
+  error: None
+INFO:__main__:加载视频片段
+INFO:__main__:加载视频片段
+INFO:__main__:加载视频片段
+INFO:__main__:加载视频片段
+INFO:__main__:加载视频片段
+INFO:__main__:自动适配最大分辨率: 1866x1110
+INFO:__main__:标准化视频 1 分辨率
+INFO:__main__:标准化视频 2 分辨率
+INFO:__main__:标准化视频 3 分辨率
+INFO:__main__:标准化视频 4 分辨率
+INFO:__main__:标准化视频 5 分辨率
+WARNING:py.warnings:D:\download\gen_video_poc\gen_video\.venv\Lib\site-packages\moviepy\video\io\ffmpeg_reader.py:123: UserWarning: Warning: in file D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step4_i2v_segment_1.mp4, 6213780 bytes wanted but 0 bytes read,at frame 300/301, at time 10.00/10.03 sec. Using the last valid frame instead.
+  warnings.warn("Warning: in file %s, "%(self.filename)+
+
+WARNING:py.warnings:D:\download\gen_video_poc\gen_video\.venv\Lib\site-packages\moviepy\video\io\ffmpeg_reader.py:123: UserWarning: Warning: in file D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step6_r2v_segment_2.mp4, 2764800 bytes wanted but 0 bytes read,at frame 299/300, at time 9.97/9.98 sec. Using the last valid frame instead.
+  warnings.warn("Warning: in file %s, "%(self.filename)+
+
+WARNING:py.warnings:D:\download\gen_video_poc\gen_video\.venv\Lib\site-packages\moviepy\video\io\ffmpeg_reader.py:123: UserWarning: Warning: in file D:\download\gen_video_poc\gen_video\outputs\run_20260303_091423_b0817a12\artifacts\step6_r2v_segment_5.mp4, 2764800 bytes wanted but 0 bytes read,at frame 270/271, at time 9.00/9.01 sec. Using the last valid frame instead.
+  warnings.warn("Warning: in file %s, "%(self.filename)+
+
+INFO:__main__:视频拼接完成（分辨率融合）
+
+============================================================
+最终拼接视频参数（分辨率融合后）:
+============================================================
+INFO:__main__:视频拼接完成
+  path: video_concat_test_3\step7_final_video.mp4
+  resolution: 1866x1110
+  fps: 30.0
+  frame_count: 1441
+  duration_seconds: 48.03
+  file_size_mb: 18.46
+  error: None
+
+============================================================
+拼接结果统计:
+============================================================
+拼接的分段数量: 5
+预期总时长: 47.94 秒
+实际总时长: 48.03 秒
+最终视频路径: video_concat_test_3\step7_final_video.mp4
+
+测试文件保留路径: video_concat_test_3
+
+✅ 测试完成！最终视频已生成: video_concat_test_3\step7_final_video.mp4
+
+进程已结束，退出代码为 0

@@ -1,0 +1,4 @@
+openai
+aiohttp
+requests
+pydantic
